@@ -37,7 +37,7 @@ So the reviewable unit here is a **row**, not a file. A correction is a line.
    git checkout -b fix/tone-of-xiawu
    ```
 
-2. **Add one line** to [`corrections.tsv`](corrections.tsv),
+2. **Add one line** to [`corrections.tsv`](../contrib/corrections.tsv),
    tab-separated, without removing the header:
 
    ```text

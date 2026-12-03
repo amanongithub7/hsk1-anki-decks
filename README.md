@@ -288,16 +288,41 @@ words you had already learned.
 
 ## 🤝 Licence and contributing
 
-Released under [CC BY 4.0](LICENSES/LICENSE.md), so you can use it, change it, share it
-or sell it, as long as you credit where it came from —
-<https://github.com/amanongithub7/hsk1-anki-decks>. The official textbook
-audio is deliberately not included in the package, and `LICENSES/LICENSE.md` explains
-that carve-out, along with a description of CC BY 4.0. The full legal text is
-vendored at [`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt), so the terms travel
-with the deck even if the licence page ever moves.
+Everything in this repository is released under the **Creative Commons
+Attribution 4.0 International Licence (CC BY 4.0)**: the deck package, the
+vocabulary, the pinyin, the example sentences and pictures, and this
+documentation. The verbatim legal text is the [`LICENSE`](LICENSE) file beside
+this README, so the terms travel with the deck instead of depending on a website
+staying up and unchanged. It is a copy of
+<https://creativecommons.org/licenses/by/4.0/legalcode> (SHA-256
+`9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411`), which stays
+the authoritative version if the two ever disagree.
+
+CC BY 4.0 is the content equivalent of an open-source licence, so you are free to
+**share** the deck, **adapt** it, and **use it commercially**. The one condition
+is **attribution**: say where it came from. You do not have to license your
+changes the same way, and you do not need to ask first. If you would rather
+changes stayed open too, fork it under CC BY-SA 4.0 instead.
+
+A credit line that works:
+
+> Chinese vocabulary decks for HSK 1 (《HSK标准教程》第 1 册, _HSK Standard
+> Course_ Book 1) — built by amanongithub, CC BY 4.0.
+
+Linking back to <https://github.com/amanongithub7/hsk1-anki-decks> is the usual
+way, and attribution belongs wherever a reader would look for it, such as the
+deck description, the README, or the course page.
+
+**What this licence does not cover.** The official audio is deliberately not
+included. The original HSK-1 recordings were published by 北京语言大学出版社
+(Beijing Language and Culture University Press) and are not covered by this
+licence, because they are not distributed with this deck; everything you can
+hear in `hsk1-anki-decks.apkg` was generated locally with macOS text-to-speech.
+If you fork this and add the publisher's recordings back, that is your call and
+your risk, and it is not something this licence grants you.
 
 Corrections and extra words are welcome, and
-[`contrib/CONTRIBUTING.md`](contrib/CONTRIBUTING.md) explains how to send one.
+[`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md) explains how to send one.
 The short version: a `.apkg` is binary, so a change cannot be reviewed as a
 file, which is why corrections are proposed as rows in
 [`contrib/corrections.tsv`](contrib/corrections.tsv). Open an issue or a pull

@@ -1,6 +1,6 @@
 # Corrections proposed by contributors.
 #
-# One TAB-separated row per correction.  See contrib/CONTRIBUTING.md.
+# One TAB-separated row per correction.  See .github/CONTRIBUTING.md.
 # A maintainer folds accepted rows into the source word lists, rebuilds
 # hsk1-anki-decks.apkg, and pushes the result onto the same branch.
 #
