@@ -80,7 +80,7 @@ taken from a publisher's release and repackaged.
 | iPhone / iPad | **AnkiMobile** from the App Store | paid, one-off |
 | Any browser | [ankiweb.net](https://ankiweb.net) — review only, no importing | free |
 
-Download `hsk1-decks.apkg` from this repository first and keep it somewhere you
+Download `hsk1-anki-decks.apkg` from this repository first and keep it somewhere you
 can find it, such as your Downloads folder.
 
 > **Using an old copy of Anki?** This package is in the newer `.apkg` layout
@@ -91,7 +91,7 @@ can find it, such as your Downloads folder.
 
 1. Open Anki.
 2. **File → Import…**
-3. Pick `hsk1-decks.apkg` and confirm.
+3. Pick `hsk1-anki-decks.apkg` and confirm.
 
 Double-clicking the file with Anki already installed usually does the same
 thing.
@@ -99,7 +99,7 @@ thing.
 ### Android (AnkiDroid)
 
 1. Save the file somewhere your phone can see, such as Downloads.
-2. Open your file manager, **tap** `hsk1-decks.apkg`, and choose
+2. Open your file manager, **tap** `hsk1-anki-decks.apkg`, and choose
    **Open with AnkiDroid**.
 3. If that is not offered: open AnkiDroid, tap the **⋮** menu in the top right
    and choose **Import**, then find the file.
@@ -107,7 +107,7 @@ thing.
 ### iPhone and iPad (AnkiMobile)
 
 1. Save the file to the **Files** app (from Safari, Mail or AirDrop).
-2. In Files, **tap** `hsk1-decks.apkg` and choose **AnkiMobile** from the share
+2. In Files, **tap** `hsk1-anki-decks.apkg` and choose **AnkiMobile** from the share
    sheet. AnkiMobile opens and imports it.
 3. If that is not offered: put the file in AnkiMobile's own folder using Finder
    or iTunes file sharing, then in AnkiMobile tap **Add/Export** →
@@ -118,7 +118,7 @@ Reviewing in a browser instead? Import on a computer or phone, tap
 
 ### Updating to a later version
 
-When new material is added, this repository gets a new `hsk1-decks.apkg` under
+When new material is added, this repository gets a new `hsk1-anki-decks.apkg` under
 the same name. To update:
 
 1. Download the new file.
@@ -223,3 +223,16 @@ signal worth acting on.
 Stop adding new cards. Set New cards/day to 0 and just work through the reviews
 you already have. Cramming new vocabulary in the final fortnight costs you the
 words you had already learned.
+
+## Licence and contributing
+
+Released under [CC BY 4.0](LICENSE.md), so you can use it, change it, share it
+or sell it, as long as you credit where it came from. The official textbook
+audio is deliberately not included in the package, and `LICENSE.md` explains
+that carve-out.
+
+Corrections and extra words are welcome, and
+[`contrib/CONTRIBUTING.md`](contrib/CONTRIBUTING.md) explains how to send one.
+The short version: a `.apkg` is binary, so a change cannot be reviewed as a
+file, which is why corrections are proposed as rows in
+[`contrib/corrections.tsv`](contrib/corrections.tsv).

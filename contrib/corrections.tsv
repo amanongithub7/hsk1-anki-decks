@@ -2,7 +2,7 @@
 #
 # One TAB-separated row per correction.  See "Contributing" in LICENSE.md.
 # A maintainer folds accepted rows into the source word lists, rebuilds
-# hsk1-decks.apkg, and pushes the result onto the same branch.
+# hsk1-anki-decks.apkg, and pushes the result onto the same branch.
 #
 #   deck                    full subdeck path as it appears inside Anki
 #   headword                the hanzi the card is built from
