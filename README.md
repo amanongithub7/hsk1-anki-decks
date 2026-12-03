@@ -275,7 +275,9 @@ Released under [CC BY 4.0](LICENSES/LICENSE.md), so you can use it, change it, s
 or sell it, as long as you credit where it came from —
 <https://github.com/amanongithub7/hsk1-anki-decks>. The official textbook
 audio is deliberately not included in the package, and `LICENSES/LICENSE.md` explains
-that carve-out, along with a description of CC BY 4.0.
+that carve-out, along with a description of CC BY 4.0. The full legal text is
+vendored at [`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt), so the terms travel
+with the deck even if the licence page ever moves.
 
 Corrections and extra words are welcome, and
 [`contrib/CONTRIBUTING.md`](contrib/CONTRIBUTING.md) explains how to send one.
