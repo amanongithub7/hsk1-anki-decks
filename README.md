@@ -13,6 +13,8 @@ any beginner in learning Chinese.
 
 Everything is accompanied with pinyin, as in the real HSK 1 exam.
 
+**Repository:** <https://github.com/amanongithub7/hsk1-anki-decks>
+
 <!-- mtoc-start -->
 
 * [1. What is Anki?](#1-what-is-anki)
@@ -60,7 +62,7 @@ point of the format.
 |            |                                                              |
 | ---------- | ------------------------------------------------------------ |
 | Notes      | 555                                                          |
-| Cards      | 1,665 (each note makes three: recognise, recall, and listen) |
+| Cards      | 1,665 (three per note — see _Types of cards_)                |
 | Decks      | 23 (19 of them hold cards)                                   |
 | Audio      | 358 clips, synthesised with macOS text-to-speech             |
 | Note types | 5                                                            |
@@ -93,6 +95,10 @@ correct, but flat. For a human model, listen to the course's own recordings sepa
 | Any browser   | [ankiweb.net](https://ankiweb.net) — review only, no importing                                                | free          |
 
 ### Step 1: Download `hsk1-anki-deck-en.apkg` from this repository
+
+Download it straight from the repository:
+<https://github.com/amanongithub7/hsk1-anki-decks/blob/main/hsk1-anki-deck-en.apkg>.
+If you cloned the repository, the file is already on your disk.
 
 > **Using an old copy of Anki?** This package is in the newer `.apkg` layout
 > introduced in Anki 23.10. If your desktop Anki is from before 2023, update it
@@ -129,6 +135,13 @@ thing.
 Reviewing in a browser instead? Import on a computer or phone, tap
 **Synchronize**, and sign in at [ankiweb.net](https://ankiweb.net) on the phone.
 
+**Check it worked.** You should end up with **555 notes spread over 19 decks**,
+under a top-level deck called `中文 HSK-1 (English)`. If you see roughly twice
+that, you have imported the package twice: delete the duplicate deck and import
+again. If you see far fewer, part of the import failed, and importing the same
+file a second time is safe — Anki matches notes by an internal id and will not
+double them.
+
 ### Updating to a later version
 
 When new material is added, this repository gets a new `hsk1-anki-deck-en.apkg` under
@@ -153,22 +166,22 @@ Two things importing cannot do, both harmless here:
 
 ## 3. What is in the deck?
 
-The deck contains notes, and each note makes three cards (recognise it, recall it, hear it).
+The deck contains 555 notes across five note types, and every note makes three cards. Which three depends on the type: a vocabulary note gives you reading, recall and listening; a grammar note gives you a fill-in-the-blank, a typed answer and a listening card; a picture note gives you picture-to-word, word-to-picture and a listening card.
 
 | Deck                                              | Notes | What it is                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | ------------------------------------------------- | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Mixed Vocabulary**                              | 256   | Every word in the deck, in one place. The union of all the lists below.                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| **Lesson Vocabulary**                             | 61    | Words the lectures use that are _outside_ the official HSK 1 list — family (哥哥 gēge, elder brother), food (蛋糕 dàngāo, cake), places (图书馆 túshūguǎn, library), and the daily-routine verbs of lesson 11 you tell the time with (起床 qǐchuáng, get up; 洗澡 xǐzǎo, shower; 打游戏 dǎ yóuxì, play video games).                                                                                                                                                                                      |
-| **Pictures**                                      | 78    | The front of the card is a picture and nothing else: you have to produce 苹果 (píngguǒ, apple) or 猫 (māo, cat) from the image. This is the shape the exam's listening and reading parts 1–2 use. Nine of them are drawn diagrams for the position words (上边 shàngbian, above).                                                                                                                                                                                                                         |
-| **Topics::Positions & Directions**                | 15    | 前边 (qiánbian, in front), 后边 (hòubian, behind), 左边 (zuǒbian, left), 上边 (shàngbian, above), 里边 (lǐbian, inside) and their short forms.                                                                                                                                                                                                                                                                                                                                                            |
-| **Topics::Objects & Animals**                     | 8     | Everyday objects and animals: 桌子 (zhuōzi, table), 椅子 (yǐzi, chair), 书 (shū, book), 狗 (gǒu, dog).                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Topics::People & Family**                       | 5     | 爸爸 (bàba, dad), 妈妈 (māma, mum), 儿子 (érzi, son), 医生 (yīshēng, doctor).                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| **Topics::Time & Dates**                          | 35    | 23 time words — 早上 (zǎoshang, morning), 下午 (xiàwǔ, afternoon), 星期 (xīngqī, week), 分钟 (fēnzhōng, minute), 刻 (kè, quarter) — plus **12 clock-reading drills** where you say the time the card shows: 现在下午三点十分 (xiànzài xiàwǔ sān diǎn shí fēn, it is 3:10 p.m.).                                                                                                                                                                                                                           |
+| **Lesson Vocabulary**                             | 61    | Words the lectures use that are _outside_ the official HSK 1 list — family (哥哥 gēge, elder brother), food (蛋糕 dàngāo, cake), places (图书馆 túshūguǎn, library), and the daily-routine verbs of lesson 11 you tell the time with (起床 qǐchuáng, get up; 洗澡 xǐzǎo, shower; 打游戏 dǎ yóuxì, play video games).                                                                                                                                                                                                    |
+| **Pictures**                                      | 78    | The front of the card is a picture and nothing else: you have to produce 苹果 (píngguǒ, apple) or 猫 (māo, cat) from the image. This is the shape the exam's listening and reading parts 1–2 use. Nine of them are drawn diagrams for the position words (上边 shàngbian, above).                                                                                                                                                                                                                              |
+| **Topics::Positions & Directions**                | 15    | 前边 (qiánbian, in front), 后边 (hòubian, behind), 左边 (zuǒbian, left), 上边 (shàngbian, above), 里边 (lǐbian, inside) and their short forms.                                                                                                                                                                                                                                                                                                                                                                      |
+| **Topics::Objects & Animals**                     | 8     | Everyday objects and animals: 桌子 (zhuōzi, table), 椅子 (yǐzi, chair), 书 (shū, book), 狗 (gǒu, dog).                                                                                                                                                                                                                                                                                                                                                                                                          |
+| **Topics::People & Family**                       | 5     | 爸爸 (bàba, dad), 妈妈 (māma, mum), 儿子 (érzi, son), 医生 (yīshēng, doctor).                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Topics::Time & Dates**                          | 35    | 23 time words — 早上 (zǎoshang, morning), 下午 (xiàwǔ, afternoon), 星期 (xīngqī, week), 分钟 (fēnzhōng, minute), 刻 (kè, quarter) — plus **12 clock-reading drills** where you say the time the card shows: 现在下午三点十分 (xiànzài xiàwǔ sān diǎn shí fēn, it is 3:10 p.m.).                                                                                                                                                                                                                                            |
 | **Sentences**                                     | 6     | Whole sentences from the lectures, to hear a full clause rather than a word.                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **Grammar::L03 … L11**                            | 47    | One fill-in-the-blank deck per lesson, drilling that lesson's language points: 什么 (shénme, what) and 是 (shì, to be) in L03; 的 (de, the possessive particle) and 呢 (ne, the question particle) in L04; 几 (jǐ, how many) and numbers under 100 in L05; 会 (huì, can) in L06; dates and serial verbs in L07; 想 (xiǎng, to want) and money in L08; 在 (zài, at) and 哪儿 (nǎr, where) in L09; 有 (yǒu, to have) for existence in L10; telling the time and putting a time word before the verb in L11. |
-| **Grammar::几 vs 多少**                           | 16    | 几 (jǐ) versus 多少 (duōshao) — both mean "how many", and the choice depends on whether you expect a small number and whether a measure word follows.                                                                                                                                                                                                                                                                                                                                                     |
-| **Pronunciation::Tone Rules (advanced concepts)** | 28    | How tones change when syllables meet: 你好 (ní hǎo) said as _ní hǎo_, 一 (yī) and 不 (bù) changing tone before other tones. This is **slightly beyond HSK 1** — see the note below.                                                                                                                                                                                                                                                                                                                       |
-| _(not included)_                                  | —     | `Listening::Official Audio` is in the full build but not in this package, because its audio belongs to the publisher.                                                                                                                                                                                                                                                                                                                                                                                     |
+| **Grammar::L03 … L11**                            | 47    | One fill-in-the-blank deck per lesson, drilling that lesson's language points: 什么 (shénme, what) and 是 (shì, to be) in L03; 的 (de, the possessive particle) and 呢 (ne, the question particle) in L04; 几 (jǐ, how many) and numbers under 100 in L05; 会 (huì, can) in L06; dates and serial verbs in L07; 想 (xiǎng, to want) and money in L08; 在 (zài, at) and 哪儿 (nǎr, where) in L09; 有 (yǒu, to have) for existence in L10; telling the time and putting a time word before the verb in L11.             |
+| **Grammar::几 vs 多少**                              | 16    | 几 (jǐ) versus 多少 (duōshao) — both mean "how many", and the choice depends on whether you expect a small number and whether a measure word follows.                                                                                                                                                                                                                                                                                                                                                        |
+| **Pronunciation::Tone Rules (advanced concepts)** | 28    | How tones change when syllables meet: 你好 (nǐ hǎo, hello) is _said_ ní hǎo, and 一 (yī, one) and 不 (bù, not) change tone before other tones. This is **slightly beyond HSK 1** — see the note below.                                                                                                                                                                                                                                                                                                        |
+| _(not included)_                                  | —     | **62 more words** in a `Listening::Official Audio` deck, cut from the course's own recordings. Those recordings are the publisher's, so they cannot be redistributed and that deck is not in this package — see the note below.                                                                                                                                                                                                                                                                           |
 
 ### Two things to know about the structure
 
@@ -182,6 +195,13 @@ deck rather than deleting it.
 listening section, but it is not required knowledge. It is recommended to leave it until the
 vocabulary feels comfortable.
 
+**The publisher's recordings are not here.** The `Listening::Official Audio` deck
+adds 62 words spoken in the textbook's own voice, which is what the exam actually
+sounds like. It is deliberately absent because 北京语言大学出版社 (Beijing Language and
+Culture University Press) owns that audio, and it is not published anywhere, so this
+README never points you at a file you cannot get. Everything you hear in this
+package is computer speech instead: clear and correctly toned, but flat.
+
 ### Types of cards
 
 Each vocabulary note makes three cards, and they are not duplicates:
@@ -193,6 +213,13 @@ Each vocabulary note makes three cards, and they are not duplicates:
 It is recommended, but not necessary to answer all three.
 If one type keeps failing while the others pass, that is the
 signal worth acting on.
+
+The other note types follow the same idea in their own shape. A **fill-in-the-blank**
+note asks you to supply the missing word, then to type it, then to understand the
+whole sentence by ear. A **picture** note shows the picture and asks for the word,
+shows the word and asks you to picture it, and plays the word for you to picture.
+A **tone** note is the odd one out: it gives you the written reading and asks which
+reading you actually say.
 
 ---
 
@@ -245,7 +272,8 @@ words you had already learned.
 ## Licence and contributing
 
 Released under [CC BY 4.0](LICENSES/LICENSE.md), so you can use it, change it, share it
-or sell it, as long as you credit where it came from. The official textbook
+or sell it, as long as you credit where it came from —
+<https://github.com/amanongithub7/hsk1-anki-decks>. The official textbook
 audio is deliberately not included in the package, and `LICENSES/LICENSE.md` explains
 that carve-out, along with a description of CC BY 4.0.
 
@@ -253,4 +281,5 @@ Corrections and extra words are welcome, and
 [`contrib/CONTRIBUTING.md`](contrib/CONTRIBUTING.md) explains how to send one.
 The short version: a `.apkg` is binary, so a change cannot be reviewed as a
 file, which is why corrections are proposed as rows in
-[`contrib/corrections.tsv`](contrib/corrections.tsv).
+[`contrib/corrections.tsv`](contrib/corrections.tsv). Open an issue or a pull
+request at <https://github.com/amanongithub7/hsk1-anki-decks>.
