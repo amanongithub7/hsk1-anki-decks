@@ -17,10 +17,10 @@ Everything is accompanied with pinyin, as in the real HSK 1 exam.
 
 <!-- mtoc-start -->
 
-* [ℹ️ 1. What is Anki?](#1-what-is-anki)
+* [ℹ️ 1. What is Anki?](#what-is-anki)
   * [Contents of the Anki package (.apkg)](#contents-of-the-anki-package-apkg)
   * [What is _not_ in the file?](#what-is-not-in-the-file)
-* [🎒 2. Importing the deck](#2-importing-the-deck)
+* [🎒 2. Importing the deck](#importing-the-deck)
   * [Step 0: install Anki](#step-0-install-anki)
   * [Step 1: Download `hsk1-anki-deck-en.apkg` from this repository](#step-1-download-hsk1-anki-deck-enapkg-from-this-repository)
   * [Step 2: Import the deck](#step-2-import-the-deck)
@@ -28,10 +28,10 @@ Everything is accompanied with pinyin, as in the real HSK 1 exam.
     * [Android (AnkiDroid)](#android-ankidroid)
     * [iPhone and iPad (AnkiMobile)](#iphone-and-ipad-ankimobile)
   * [Updating to a later version](#updating-to-a-later-version)
-* [📖 3. What is in the deck?](#3-what-is-in-the-deck)
+* [📖 3. What is in the deck?](#what-is-in-the-deck)
   * [Two things to know about the structure](#two-things-to-know-about-the-structure)
   * [Types of cards](#types-of-cards)
-* [🌻 4. How to study with this deck?](#4-how-to-study-with-this-deck)
+* [🌻 4. How to study with this deck?](#how-to-study-with-this-deck)
   * [Setup before your first session](#setup-before-your-first-session)
   * [Tips](#tips)
   * [Suitable order of deck exploration](#suitable-order-of-deck-exploration)
@@ -39,6 +39,8 @@ Everything is accompanied with pinyin, as in the real HSK 1 exam.
 * [🤝 Licence and contributing](#licence-and-contributing)
 
 <!-- mtoc-end -->
+
+<a id="what-is-anki"></a>
 
 ## ℹ️ 1. What is Anki?
 
@@ -80,6 +82,8 @@ you hear is generated locally by the computer's speech synthesiser: clear, and
 correct, but flat. For a human model, listen to the course's own recordings separately.
 
 ---
+
+<a id="importing-the-deck"></a>
 
 ## 🎒 2. Importing the deck
 
@@ -164,6 +168,8 @@ Two things importing cannot do, both harmless here:
 
 ---
 
+<a id="what-is-in-the-deck"></a>
+
 ## 📖 3. What is in the deck?
 
 The deck contains 555 notes across five note types, and every note makes three cards. Which three depends on the type: a vocabulary note gives you reading, recall and listening; a grammar note gives you a fill-in-the-blank, a typed answer and a listening card; a picture note gives you picture-to-word, word-to-picture and a listening card.
@@ -223,6 +229,8 @@ reading you actually say.
 
 ---
 
+<a id="how-to-study-with-this-deck"></a>
+
 ## 🌻 4. How to study with this deck?
 
 ### Setup before your first session
@@ -268,6 +276,8 @@ you already have. Cramming new vocabulary in the final fortnight may cost you th
 words you had already learned.
 
 ---
+
+<a id="licence-and-contributing"></a>
 
 ## 🤝 Licence and contributing
 
