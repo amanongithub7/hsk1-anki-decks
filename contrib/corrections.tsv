@@ -1,0 +1,14 @@
+# Corrections proposed by contributors.
+#
+# One TAB-separated row per correction.  See "Contributing" in LICENSE.md.
+# A maintainer folds accepted rows into the source word lists, rebuilds
+# hsk1-decks.apkg, and pushes the result onto the same branch.
+#
+#   deck                    full subdeck path as it appears inside Anki
+#   headword                the hanzi the card is built from
+#   field                   hanzi | pinyin | english | sentence | audio | add-word
+#   current                 what the deck says now (leave blank when adding)
+#   corrected               what it should say
+#   why                     source or reason -- a reviewer has to be able to check it
+#
+deck	headword	field	current	corrected	why
