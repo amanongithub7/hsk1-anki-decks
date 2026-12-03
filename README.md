@@ -66,6 +66,12 @@ point of the format.
 | Note types | 5                                                            |
 | Scheduling | none — your calendar starts from your first answer           |
 
+The filename carries a language suffix, because a link in a message should never
+silently change language on the reader. `hsk1-anki-decks.apkg` and
+`hsk1-anki-deck-en.apkg` are the same file — `-en` marks the language of the
+deck, and translations will join them as `-es`, `-fr` and so on. The unsuffixed
+name stays the canonical one to download.
+
 ### What is _not_ in the file?
 
 The recorded audio from the textbook. The 26 lesson MP3s are published by
