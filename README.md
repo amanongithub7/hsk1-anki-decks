@@ -239,7 +239,7 @@ words you had already learned.
 
 ## Licence and contributing
 
-Released under [CC BY 4.0](LICENSE.md), so you can use it, change it, share it
+Released under [CC BY 4.0](LICENSES/LICENSE.md), so you can use it, change it, share it
 or sell it, as long as you credit where it came from. The official textbook
 audio is deliberately not included in the package, and `LICENSES/LICENSE.md` explains
 that carve-out.

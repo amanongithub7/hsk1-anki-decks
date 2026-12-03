@@ -6,7 +6,7 @@ Attribution 4.0 International Licence (CC BY 4.0)**: the deck package
 pictures, and this documentation.
 
 The full legal text is kept in this repository at
-[`LICENSES/CC-BY-4.0.txt`](LICENSES/CC-BY-4.0.txt), so the terms travel with the
+[`CC-BY-4.0.txt`](CC-BY-4.0.txt), so the terms travel with the
 deck instead of depending on a website staying up and unchanged. It is a
 verbatim copy of <https://creativecommons.org/licenses/by/4.0/legalcode>
 (SHA-256 `9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411`),
