@@ -19,7 +19,7 @@ Everything is accompanied with pinyin, as in the real HSK 1 exam.
 
 * [ℹ️ 1. What is Anki?](#1-what-is-anki)
   * [Contents of the Anki package (.apkg)](#contents-of-the-anki-package-apkg)
-  * [What is _not_ in the file?](#what-is-_not_-in-the-file)
+  * [What is _not_ in the file?](#what-is-not-in-the-file)
 * [🎒 2. Importing the deck](#2-importing-the-deck)
   * [Step 0: install Anki](#step-0-install-anki)
   * [Step 1: Download `hsk1-anki-deck-en.apkg` from this repository](#step-1-download-hsk1-anki-deck-enapkg-from-this-repository)
