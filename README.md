@@ -3,7 +3,7 @@
 A complete beginner's deck for **HSK 1 (汉语水平考试一级, HSK Level 1)**, useful to
 any beginner in learning Chinese.
 
-**1,653 cards**, covering 《HSK标准教程》第 1 册 (_HSK Standard Course_, Book 1):
+**1,665 cards**, covering 《HSK标准教程》第 1 册 (_HSK Standard Course_, Book 1):
 
 - all 151 HSK 1 words
 - the grammar rules from lessons 3-11 (Tsinghua SIGS Elementary Chinese B)
@@ -59,10 +59,10 @@ point of the format.
 
 |            |                                                              |
 | ---------- | ------------------------------------------------------------ |
-| Notes      | 551                                                          |
-| Cards      | 1,653 (each note makes three: recognise, recall, and listen) |
+| Notes      | 555                                                          |
+| Cards      | 1,665 (each note makes three: recognise, recall, and listen) |
 | Decks      | 23 (19 of them hold cards)                                   |
-| Audio      | 356 clips, synthesised with macOS text-to-speech             |
+| Audio      | 358 clips, synthesised with macOS text-to-speech             |
 | Note types | 5                                                            |
 | Scheduling | none — your calendar starts from your first answer           |
 
@@ -154,8 +154,8 @@ The deck contains notes, and each note makes three cards (recognise it, recall i
 
 | Deck                                              | Notes | What it is                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | ------------------------------------------------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Mixed Vocabulary**                              | 254   | Every word in the deck, in one place. The union of all the lists below.                                                                                                                                                                                                                                                                                                                                                                  |
-| **Lesson Vocabulary**                             | 59    | Words the lectures use that are _outside_ the official HSK 1 list — family (哥哥 gēge, elder brother), food (蛋糕 dàngāo, cake), places (图书馆 túshūguǎn, library), and the daily-routine verbs of lesson 11 you tell the time with (起床 qǐchuáng, get up; 洗澡 xǐzǎo, shower; 打游戏 dǎ yóuxì, play video games).                                                                                                                                                                                                                                                                     |
+| **Mixed Vocabulary**                              | 256   | Every word in the deck, in one place. The union of all the lists below.                                                                                                                                                                                                                                                                                                                                                                  |
+| **Lesson Vocabulary**                             | 61    | Words the lectures use that are _outside_ the official HSK 1 list — family (哥哥 gēge, elder brother), food (蛋糕 dàngāo, cake), places (图书馆 túshūguǎn, library), and the daily-routine verbs of lesson 11 you tell the time with (起床 qǐchuáng, get up; 洗澡 xǐzǎo, shower; 打游戏 dǎ yóuxì, play video games).                                                                                                                                                                                                                                                                     |
 | **Pictures**                                      | 78    | The front of the card is a picture and nothing else: you have to produce 苹果 (píngguǒ, apple) or 猫 (māo, cat) from the image. This is the shape the exam's listening and reading parts 1–2 use. Nine of them are drawn diagrams for the position words (上边 shàngbian, above).                                                                                                                                                        |
 | **Topics::Positions & Directions**                | 15    | 前边 (qiánbian, in front), 后边 (hòubian, behind), 左边 (zuǒbian, left), 上边 (shàngbian, above), 里边 (lǐbian, inside) and their short forms.                                                                                                                                                                                                                                                                                           |
 | **Topics::Objects & Animals**                     | 8     | Everyday objects and animals: 桌子 (zhuōzi, table), 椅子 (yǐzi, chair), 书 (shū, book), 狗 (gǒu, dog).                                                                                                                                                                                                                                                                                                                                   |
@@ -198,7 +198,7 @@ signal worth acting on.
 ### Setup before your first session
 
 Open **Deck options** for the main deck and raise **New cards/day** from the
-default 20. The whole deck is 1,653 cards; at 20 a day you would still be
+default 20. The whole deck is 1,665 cards; at 20 a day you would still be
 meeting new words in six months. A reasonable target is **40–60**, which is
 20–30 focused minutes a day.
 
